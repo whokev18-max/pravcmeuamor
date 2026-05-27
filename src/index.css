@@ -1,0 +1,68 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+.container {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #ffb3c6, #ff758f);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.start-screen,
+.message-screen {
+  z-index: 2;
+}
+
+h1,
+h2 {
+  color: white;
+}
+
+button {
+  margin-top: 20px;
+  padding: 15px 35px;
+  border: none;
+  border-radius: 40px;
+  background: #ff4d6d;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.message-box {
+  background: rgba(255,255,255,0.2);
+  padding: 40px;
+  border-radius: 30px;
+  color: white;
+  max-width: 500px;
+}
+
+.message-box p {
+  font-size: 28px;
+}
+
+.heart {
+  position: absolute;
+  font-size: 30px;
+  animation: float 3s infinite ease-in-out;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-20px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
